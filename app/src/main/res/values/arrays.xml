@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="FromDrDw">
+        <item>7:30 am</item>
+        <item>10:37 am</item>
+        <item>11:30 am</item>
+        <item>12:15 pm</item>
+    </string-array>
+    <string-array name="ToDrDw">
+        <item>2:20 pm</item>
+        <item>11:10 am</item>
+        <item>IDK pm</item>
+        <item>IDK pm</item>
+    </string-array>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/gray">
+
+    <TextView
+        android:id="@+id/main_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:fontFamily="@font/aktivgrotesk"
+        android:text="Welcome to The Foresters Kitchen FORESTERS!"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="#ffffffff"
+        android:textSize="32dp" />
+
+    <Button
+        android:id="@+id/google_sign_in_button"
+        android:layout_width="300dp"
+        android:layout_height="120dp"
+        android:layout_below="@+id/main_title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="Sign In with Google"
+        android:textSize="25dp"
+        android:textColor="#ffffffff"
+        android:textAlignment="center"
+        android:visibility="visible"
+        app:backgroundTint="@color/blue"/>
+
+    <ImageView
+        android:id="@+id/logo_image"
+        android:layout_width="350dp"
+        android:layout_height="250dp"
+        android:layout_above="@+id/main_title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/fplogo" />
+
+    <TextView
+        android:id="@+id/address_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="3701 Eldorado Avenue Phone: (443)-984-2000"
+        android:textColor="#ffffffff"
+        android:textSize="18dp" />
+</RelativeLayout>

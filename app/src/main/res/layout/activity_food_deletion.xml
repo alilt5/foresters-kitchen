@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/graybg">
+
+    <TextView
+        android:id="@+id/InstView"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Select the food item to remove from the calendar"
+        android:textSize="20dp"
+        android:textColor="@color/white"/>
+
+    <ListView
+        android:id="@+id/foodListView"
+        android:layout_below="@id/InstView"
+        android:layout_width="375dp"
+        android:layout_height="600dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="0.5dp"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/EPBackBtn"
+        android:layout_width="415dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/foodListView"
+        android:gravity="center"
+        android:backgroundTint="@color/black"
+        android:textColor="@color/white"
+        android:text="BACK TO FOOD MENU"
+        android:textSize="25dp"
+        android:fontFamily="@font/aktivgrotesk"/>
+</RelativeLayout>

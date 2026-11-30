@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/MainLayout"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/graybg">
+
+    <TextView
+        android:id="@+id/GuideText"
+        android:layout_width="415dp"
+        android:layout_height="30dp"
+        android:layout_below="@+id/MonthRibbonBtn"
+        android:layout_toRightOf="@+id/BGRibbon"
+        android:background="@color/black"
+        android:text="Tap the food option you want to add to cart"
+        android:textColor="@color/white"
+        android:textSize="18dp"/>
+
+    <ImageView
+        android:id="@+id/panel1"
+        android:layout_width="415dp"
+        android:layout_height="238dp"
+        android:layout_marginTop="96dp"
+        android:background="@drawable/panel1bg"/>
+
+    <ImageView
+        android:id="@+id/panel11"
+        android:layout_width="415dp"
+        android:layout_height="175dp"
+        android:layout_below="@+id/panel1"
+        android:layout_marginTop="-185dp"
+        android:background="@drawable/panel12bg"/>
+
+    <TextView
+        android:id="@+id/Date1"
+        android:layout_width="210dp"
+        android:layout_height="150dp"
+        android:layout_alignTop="@+id/panel1"
+        android:layout_marginLeft="31dp"
+        android:layout_marginTop="96dp"
+        android:fontFamily="@font/aktivgrotesk"
+        android:gravity="right"
+        android:rotation="-90"
+        android:text="00/00"
+        android:textColor="@color/gray60"
+        android:textSize="60dp"/>
+
+    <TextView
+        android:id="@+id/FoodHeader"
+        android:layout_width="265dp"
+        android:layout_height="70dp"
+        android:layout_above="@+id/panel11"
+        android:layout_alignStart="@+id/Date1"
+        android:layout_marginLeft="105dp"
+        android:layout_marginBottom="100dp"
+        android:fontFamily="@font/aktivgrotesk"
+        android:gravity="center"
+        android:text="NO FOOD"
+        android:textAlignment="gravity"
+        android:textColor="@color/white"
+        android:textSize="35dp"
+        android:textAllCaps="true"/>
+
+    <TextView
+        android:id="@+id/FoodDesc"
+        android:layout_width="265dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/FoodHeader"
+        android:layout_alignStart="@+id/Date1"
+        android:layout_marginLeft="105dp"
+        android:layout_marginTop="-95dp"
+        android:fontFamily="@font/minervamodern"
+        android:gravity="center_horizontal"
+        android:text="Check the calendar\nfor other days!"
+        android:textAlignment="gravity"
+        android:textColor="@color/black"
+        android:textSize="20dp"/>
+
+    <TextView
+        android:id="@+id/Ingredients"
+        android:layout_width="265dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/FoodDesc"
+        android:layout_alignStart="@+id/FoodDesc"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-5dp"
+        android:fontFamily="@font/minervamodern"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textAlignment="gravity"
+        android:textColor="@color/black"
+        android:textSize="13dp"/>
+
+    <Button
+        android:id="@+id/ConfirmButton"
+        android:layout_width="265dp"
+        android:layout_height="70dp"
+        android:layout_above="@+id/panel11"
+        android:layout_alignStart="@+id/Date1"
+        android:layout_marginLeft="105dp"
+        android:layout_marginBottom="100dp"
+        android:background="@color/invisible"
+        app:cornerRadius="0dp"/>
+
+    <ImageView
+        android:id="@+id/panel2"
+        android:layout_width="415dp"
+        android:layout_height="238dp"
+        android:layout_below="@+id/panel1"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/panel2bg"/>
+
+    <ImageView
+        android:id="@+id/panel12"
+        android:layout_width="415dp"
+        android:layout_height="175dp"
+        android:layout_below="@+id/panel2"
+        android:layout_marginTop="-185dp"
+        android:background="@drawable/panel12bg"/>
+
+    <TextView
+        android:id="@+id/Date2"
+        android:layout_width="210dp"
+        android:layout_height="150dp"
+        android:layout_alignTop="@+id/panel2"
+        android:layout_marginLeft="31dp"
+        android:layout_marginTop="96dp"
+        android:fontFamily="@font/aktivgrotesk"
+        android:gravity="right"
+        android:rotation="-90"
+        android:text="00/00"
+        android:textColor="@color/gray60"
+        android:textSize="60dp"/>
+
+    <TextView
+        android:id="@+id/FoodHeader2"
+        android:layout_width="265dp"
+        android:layout_height="70dp"
+        android:layout_above="@+id/panel12"
+        android:layout_alignStart="@+id/Date2"
+        android:layout_marginLeft="105dp"
+        android:layout_marginBottom="102dp"
+        android:fontFamily="@font/aktivgrotesk"
+        android:gravity="center"
+        android:text="NO FOOD"
+        android:textAlignment="gravity"
+        android:textColor="@color/white"
+        android:textSize="35dp"
+        android:textAllCaps="true"/>
+
+    <TextView
+        android:id="@+id/FoodDesc2"
+        android:layout_width="265dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/FoodHeader2"
+        android:layout_alignStart="@+id/Date2"
+        android:layout_marginLeft="105dp"
+        android:layout_marginTop="-95dp"
+        android:fontFamily="@font/minervamodern"
+        android:gravity="center_horizontal"
+        android:text="Check the calendar\nfor other days!"
+        android:textAlignment="gravity"
+        android:textColor="@color/black"
+        android:textSize="20dp"/>
+
+    <TextView
+        android:id="@+id/Ingredients2"
+        android:layout_width="265dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/FoodDesc2"
+        android:layout_alignStart="@+id/FoodDesc2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-5dp"
+        android:fontFamily="@font/minervamodern"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textAlignment="gravity"
+        android:textColor="@color/black"
+        android:textSize="13dp"/>
+
+    <Button
+        android:id="@+id/ConfirmButton2"
+        android:layout_width="265dp"
+        android:layout_height="70dp"
+        android:layout_above="@+id/panel12"
+        android:layout_alignStart="@+id/Date2"
+        android:layout_marginLeft="105dp"
+        android:layout_marginBottom="102dp"
+        android:background="@color/invisible"
+        app:cornerRadius="0dp"/>
+
+    <ImageButton
+        android:id="@+id/MonthRibbonBtn"
+        android:layout_width="fill_parent"
+        android:layout_height="59dp"
+        android:background="@drawable/bgmonthribbon"
+        app:cornerRadius="0dp"
+        android:scaleType="centerCrop"/>
+
+    <Button
+        android:id="@+id/PrevBtn"
+        android:layout_width="176dp"
+        android:layout_height="40dp"
+        android:layout_below="@id/panel1"
+        android:layout_marginTop="20dp"
+        android:layout_toRightOf="@+id/BGRibbon"
+        android:backgroundTint="@color/black"
+        android:fontFamily="@font/aktivgrotesk"
+        android:text="YESTERDAY"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:gravity="center"
+        android:textAlignment="gravity"
+        app:cornerRadius="0sp"/>
+
+    <Button
+        android:id="@+id/NextBtn"
+        android:layout_width="176dp"
+        android:layout_height="40dp"
+        android:layout_below="@id/panel1"
+        android:layout_marginTop="20dp"
+        android:layout_toRightOf="@+id/PrevBtn"
+        android:backgroundTint="@color/black"
+        android:fontFamily="@font/aktivgrotesk"
+        android:text="TOMORROW"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:gravity="center"
+        android:textAlignment="gravity"
+        app:cornerRadius="0sp"/>
+
+    <ImageView
+        android:id="@+id/CartScreen"
+        android:layout_width="415dp"
+        android:layout_height="670dp"
+        android:layout_below="@+id/MonthRibbonBtn"
+        android:layout_toRightOf="@+id/BGRibbon"
+        android:background="@color/gray"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:id="@+id/CartItems"
+        android:layout_width="415dp"
+        android:layout_height="670dp"
+        android:layout_below="@+id/MonthRibbonBtn"
+        android:layout_toRightOf="@+id/BGRibbon"
+        android:fontFamily="@font/aktivgrotesk"
+        android:textColor="#ff218822"
+        android:textSize="38dp"
+        android:orientation="vertical"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/EmptyCartText"
+        android:layout_width="415dp"
+        android:layout_height="670dp"
+        android:layout_below="@+id/MonthRibbonBtn"
+        android:layout_toRightOf="@+id/BGRibbon"
+        android:fontFamily="@font/aktivgrotesk"
+        android:text="The cart is empty!"
+        android:textColor="#ff218822"
+        android:textSize="38dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/CartTotalText"
+        android:layout_width="415dp"
+        android:layout_height="40dp"
+        android:layout_below="@+id/CartScreen"
+        android:layout_marginTop="-40dp"
+        android:layout_toRightOf="@+id/BGRibbon"
+        android:fontFamily="@font/aktivgrotesk"
+        android:text="Total: "
+        android:textColor="#ff218822"
+        android:textSize="38dp"
+        android:visibility="gone"/>
+
+    <ImageButton
+        android:id="@+id/CartBackButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginLeft="-60dp"
+        android:layout_marginTop="-60dp"
+        android:layout_toEndOf="@+id/CartScreen"
+        android:layout_below="@+id/CartScreen"
+        android:background="@drawable/mpbackbtn"
+        app:cornerRadius="0dp"
+        android:visibility="gone"/>
+
+    <ImageButton
+        android:id="@+id/CartClearButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginRight="-60dp"
+        android:layout_marginTop="-60dp"
+        android:layout_toEndOf="@+id/BGRibbon"
+        android:layout_below="@+id/CartScreen"
+        android:background="@drawable/clearcartbtn"
+        app:cornerRadius="0dp"
+        android:visibility="gone"/>
+
+
+
+    <ImageView
+        android:id="@+id/BGRibbon"
+        android:layout_width="59dp"
+        android:layout_height="fill_parent"
+        android:background="@drawable/bgribbon"/>
+    <ImageButton
+        android:id="@+id/RefreshButton"
+        android:layout_width="59dp"
+        android:layout_height="59dp"
+        android:layout_alignBottom="@+id/BGRibbon"
+        android:background="@drawable/signoutbtn"
+        app:cornerRadius="0dp"/>
+    <ImageButton
+        android:id="@+id/HelpButton"
+        android:layout_width="59dp"
+        android:layout_height="59dp"
+        android:layout_above="@+id/RefreshButton"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/mpbackbtn"
+        app:cornerRadius="0dp"
+        android:visibility="gone"/>
+    <ImageButton
+        android:id="@+id/DateSelButton"
+        android:layout_width="59dp"
+        android:layout_height="118dp"
+        android:layout_above="@+id/HelpButton"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/dateselbtn"
+        app:cornerRadius="0dp"
+        android:visibility="gone"/>
+</RelativeLayout>
